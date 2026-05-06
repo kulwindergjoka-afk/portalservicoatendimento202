@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no">
+    <title>Só Prata | Excelência em Comércio de Joias e Acessórios</title>
+    <!-- Bootstrap 5 + Icons + Google Fonts -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Google Fonts (Poppins para elegância) -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: #f8f5f2;
+            scroll-behavior: smooth;
+        }
+        /* Cores personalizadas: tons de prata, cinza elegante e detalhes dourados */
+        :root {
+            --silver-light: #e9ecef;
+            --silver-dark: #adb5bd;
+            --gold-accent: #c7a44b;
+            --gold-hover: #dbb45c;
+            --charcoal: #2c3e4e;
+            --bg-soft: #ffffff;
+        }
+        .navbar-brand {
+            font-weight: 700;
+            font-size: 1.8rem;
+            letter-spacing: -0.5px;
+            color: var(--charcoal);
+        }
+        .navbar-brand span {
+            color: var(--gold-accent);
+            font-weight: 800;
+        }
+        .nav-link {
+            font-weight: 500;
+            color: #4a5b6b;
+            transition: 0.3s;
+        }
+        .nav-link:hover {
+            color: var(--gold-accent);
+        }
+        .btn-gold {
+            background: var(--gold-accent);
+            color: #fff;
+            border: none;
+            padding: 10px 28px;
+            font-weight: 600;
+            border-radius: 40px;
+            transition: all 0.3s ease;
+        }
+        .btn-gold:hover {
+            background: var(--gold-hover);
+            transform: translateY(-3px);
+            box-shadow: 0 10px 20px rgba(199,164,75,0.2);
+            color: #fff;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #fefaf5 0%, #f2ede7 100%);
+            padding: 80px 0 70px;
+        }
+        .hero-title {
+            font-size: 3.2rem;
+            font-weight: 700;
+            color: #1f2e3a;
+        }
+        .hero-title i {
+            color: var(--gold-accent);
+            font-size: 2.8rem;
+        }
+        .highlight {
+            color: var(--gold-accent);
+            border-bottom: 2px dashed var(--gold-accent);
+        }
+        .info-card {
+            background: white;
+            border-radius: 24px;
+            box-shadow: 0 20px 35px -12px rgba(0,0,0,0.07);
+            transition: transform 0.2s;
+            border: none;
+        }
+        .info-card:hover {
+            transform: translateY(-6px);
+        }
+        .icon-circle {
+            width: 70px;
+            height: 70px;
+            background: #f0ede8;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 2rem;
+            color: var(--gold-accent);
+            margin-bottom: 1.2rem;
+        }
+        .section-title {
+            position: relative;
+            font-weight: 700;
+            color: #2c3e4e;
+            margin-bottom: 3rem;
+        }
+        .section-title:after {
+            content: '';
+            display: block;
+            width: 80px;
+            height: 3px;
+            background: var(--gold-accent);
+            margin: 12px auto 0;
+            border-radius: 4px;
+        }
+        .footer {
+            background: #1e2a32;
+            color: #cddde9;
+        }
+        .footer a {
+            color: #cddde9;
+            text-decoration: none;
+            transition: 0.2s;
+        }
+        .footer a:hover {
+            color: var(--gold-accent);
+        }
+        .badge-timeline {
+            background: #e9ecef;
+            color: #1f2e3a;
+            font-weight: 500;
+            border-radius: 50px;
+            padding: 8px 16px;
+        }
+        .social-icons i {
+            font-size: 1.3rem;
+            margin: 0 8px;
+            transition: 0.2s;
+            color: #cddde9;
+        }
+        .social-icons i:hover {
+            color: var(--gold-accent);
+            transform: scale(1.1);
+        }
+        .feature-icon {
+            font-size: 2.2rem;
+            color: var(--gold-accent);
+        }
+        @media (max-width: 768px) {
+            .hero-title {
+                font-size: 2.2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navegação / Navbar -->
+    <nav class="navbar navbar-expand-lg bg-white py-3 shadow-sm sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">Só<span>Prata</span></a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarMain" aria-controls="navbarMain" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarMain">
+                <ul class="navbar-nav ms-auto mb-2 mb-lg-0 gap-3">
+                    <li class="nav-item"><a class="nav-link" href="#inicio">Início</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#sobre">Sobre</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#diferenciais">Diferenciais</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contato">Contato</a></li>
+                </ul>
+                <a href="#contato" class="btn btn-gold ms-lg-3 mt-3 mt-lg-0">Fale Conosco <i class="bi bi-whatsapp ms-1"></i></a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero / Destaque principal -->
+    <section id="inicio" class="hero-section">
+        <div class="container">
+            <div class="row align-items-center g-5">
+                <div class="col-lg-7">
+                    <h1 class="hero-title mb-4">
+                        <i class="bi bi-gem"></i> Brilho e Tradição<br>
+                        em Cada <span class="highlight">Peça</span>
+                    </h1>
+                    <p class="lead text-secondary mb-4">Há mais de 30 anos oferecendo joias em prata com design sofisticado, qualidade impecável e atendimento que reflete o brilho que você merece.</p>
+                    <div class="d-flex flex-wrap gap-3 mb-4">
+                        <div><i class="bi bi-trophy-fill text-warning me-1"></i> <strong>+30 anos</strong> de história</div>
+                        <div><i class="bi bi-shield-check text-success me-1"></i> Pequeno Porte com <strong>grande credibilidade</strong></div>
+                        <div><i class="bi bi-star-fill text-warning me-1"></i> 100% produtos certificados</div>
+                    </div>
+                    <a href="#sobre" class="btn btn-outline-dark rounded-pill px-4 py-2">Conheça nossa jornada <i class="bi bi-arrow-right"></i></a>
+                </div>
+                <div class="col-lg-5 text-center">
+                    <div class="bg-white p-4 rounded-4 shadow-lg d-inline-block">
+                        <i class="bi bi-award-fill" style="font-size: 4rem; color: #c7a44b;"></i>
+                        <h3 class="mt-3 fs-4">Só Prata Comercial LTDA</h3>
+                        <p class="text-muted mb-0">Excelência em artigos de prata fina</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Seção de dados oficiais / Empresa (informações estruturais) -->
+    <section class="py-5 bg-white">
+        <div class="container">
+            <div class="row g-4 justify-content-center">
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card h-100 p-4 text-center">
+                        <div class="icon-circle"><i class="bi bi-building"></i></div>
+                        <h5 class="fw-bold">Razão Social</h5>
+                        <p class="text-muted small">So Prata Comercial LTDA</p>
+                        <hr>
+                        <i class="bi bi-cnpj"></i> <strong>CNPJ:</strong><br> 00.608.603/0001-70
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card h-100 p-4 text-center">
+                        <div class="icon-circle"><i class="bi bi-calendar-check"></i></div>
+                        <h5 class="fw-bold">Desde 1995</h5>
+                        <p class="fw-semibold">Data de Abertura</p>
+                        <p class="text-muted">18/05/1995</p>
+                        <span class="badge-timeline"><i class="bi bi-clock-history me-1"></i> 30 anos, 11 meses e 19 dias</span>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card h-100 p-4 text-center">
+                        <div class="icon-circle"><i class="bi bi-briefcase"></i></div>
+                        <h5 class="fw-bold">Porte da Empresa</h5>
+                        <p class="fs-5 fw-semibold text-primary">Pequeno Porte</p>
+                        <p class="text-muted">Agilidade, confiança e compromisso local.</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-3">
+                    <div class="info-card h-100 p-4 text-center">
+                        <div class="icon-circle"><i class="bi bi-gavel"></i></div>
+                        <h5 class="fw-bold">Natureza Jurídica</h5>
+                        <p>Sociedade Empresária Limitada</p>
+                        <i class="bi bi-check2-circle text-success"></i> Regular / Ativa
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Sobre + frase inspiradora -->
+    <section id="sobre" class="py-5" style="background: #fefaf5;">
+        <div class="container">
+            <div class="row justify-content-center mb-5">
+                <div class="col-lg-8 text-center">
+                    <h2 class="section-title">Nossa Trajetória em Prata</h2>
+                    <p class="fs-5 text-secondary">"Tradição que brilha em cada detalhe, evolução com alma artesanal."</p>
+                </div>
+            </div>
+            <div class="row align-items-center g-5">
+                <div class="col-md-6">
+                    <img src="https://placehold.co/600x400/e9ecef/aaa?text=Joias+em+Prata" alt="Joias em prata" class="img-fluid rounded-4 shadow" style="object-fit: cover;">
+                </div>
+                <div class="col-md-6">
+                    <div class="bg-white p-4 rounded-4 shadow-sm">
+                        <i class="bi bi-quote fs-1" style="color: #c7a44b;"></i>
+                        <p class="fst-italic fs-5">“Honramos cada um dos mais de 30 anos de existência, oferecendo peças únicas que contam histórias. Aqui na Só Prata, a prata encontra a arte e a confiança do cliente é nosso maior tesouro.”</p>
+                        <hr>
+                        <div><i class="bi bi-geo-alt-fill me-2 text-secondary"></i> <strong>Sede administrativa:</strong> Florianópolis - SC</div>
+                        <div class="mt-3"><i class="bi bi-envelope-paper"></i> Compromisso com qualidade certificada, design atemporal e atendimento humanizado. Referência regional no comércio de semijoias e prataria fina.</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Diferenciais / ícones e frases motivacionais -->
+    <section id="diferenciais" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Motivos para <span class="text-dark">Brilhar</span> Conosco</h2>
+                <p class="text-muted">Qualidade, tradição e inovação em cada experiência</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4 rounded-4">
+                        <div><i class="bi bi-gem feature-icon"></i></div>
+                        <h4 class="mt-3 fw-semibold">Joias 100% Originais</h4>
+                        <p>Prata 925 com banho de ródio, garantia de brilho duradouro e certificação de procedência.</p>
+                        <i class="bi bi-star-fill text-warning"></i> <i class="bi bi-star-fill text-warning"></i> <i class="bi bi-star-fill text-warning"></i>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4 rounded-4">
+                        <div><i class="bi bi-truck feature-icon"></i></div>
+                        <h4 class="mt-3 fw-semibold">Entrega Rápida</h4>
+                        <p>Enviamos para todo Brasil com embalagem especial e seguro contra avarias. Confiança em cada entrega.</p>
+                        <div class="text-gold mt-2"><i class="bi bi-box-seam"></i> Logística própria</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4 rounded-4">
+                        <div><i class="bi bi-headset feature-icon"></i></div>
+                        <h4 class="mt-3 fw-semibold">Atendimento Prata</h4>
+                        <p>Equipe especializada para auxiliar na escolha da peça ideal para você ou para presentear.</p>
+                        <p class="small mt-2"><i class="bi bi-chat-dots"></i> Consultoria online e WhatsApp</p>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4 rounded-4">
+                        <div><i class="bi bi-person-badge feature-icon"></i></div>
+                        <h4 class="mt-3 fw-semibold">+30 anos de mercado</h4>
+                        <p>Empresa de pequeno porte com grande história e solidez, respeitando clientes e colaboradores.</p>
+                        <div><i class="bi bi-calendar-heart"></i> Fundada em 18/05/1995</div>
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4 rounded-4">
+                        <div><i class="bi bi-hand-thumbs-up feature-icon"></i></div>
+                        <h4 class="mt-3 fw-semibold">Garantia de Satisfação</h4>
+                        <p>Política de troca e reparos. Seu brilho é o nosso compromisso.</p>
+                        <i class="bi bi-shield-check"></i> Clientes fiéis desde 1995
+                    </div>
+                </div>
+                <div class="col-md-6 col-lg-4">
+                    <div class="card border-0 shadow-sm h-100 text-center p-4 rounded-4">
+                        <div><i class="bi bi-credit-card feature-icon"></i></div>
+                        <h4 class="mt-3 fw-semibold">Facilidade de Pagamento</h4>
+                        <p>Parcelamento especial, PIX, boleto e cartões. Compre com segurança e praticidade.</p>
+                        <i class="bi bi-qr-code"></i> Pix à vista com desconto
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Frases de impacto + citação com ícone bronze -->
+    <section class="py-5" style="background: linear-gradient(120deg, #f3efe8, #f7f3ed);">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-10">
+                    <div class="text-center p-4 p-md-5">
+                        <i class="bi bi-chat-quote-fill display-1 text-secondary opacity-25"></i>
+                        <p class="fs-3 fw-light lh-base">“A elegância não está em vestir uma peça rara, mas na forma como a prata reflete sua verdadeira essência.”</p>
+                        <footer class="blockquote-footer mt-3 fs-6">Só Prata – <cite title="Filosofia">Excelência que brilha</cite></footer>
+                        <hr class="w-25 mx-auto my-4">
+                        <div class="row mt-4">
+                            <div class="col-sm-6 mb-3">
+                                <div class="bg-white p-3 rounded-4 shadow-sm">
+                                    <i class="bi bi-arrow-repeat text-gold"></i> <strong>Missão:</strong> Encantar com joias que unem tradição e modernidade.
+                                </div>
+                            </div>
+                            <div class="col-sm-6 mb-3">
+                                <div class="bg-white p-3 rounded-4 shadow-sm">
+                                    <i class="bi bi-eye text-gold"></i> <strong>Visão:</strong> Ser referência nacional em artigos de prata com excelência.
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contato e informações adicionais -->
+    <section id="contato" class="py-5 bg-white">
+        <div class="container">
+            <div class="text-center mb-5">
+                <h2 class="section-title">Fale com a Só Prata</h2>
+                <p>Estamos prontos para oferecer atendimento personalizado e tirar suas dúvidas.</p>
+            </div>
+            <div class="row g-5">
+                <div class="col-lg-5">
+                    <div class="bg-light p-4 rounded-4 h-100">
+                        <h4 class="fw-bold mb-3"><i class="bi bi-telephone-inbound me-2"></i>Canais de atendimento</h4>
+                        <ul class="list-unstyled">
+                            <li class="mb-3"><i class="bi bi-whatsapp text-success me-3 fs-5"></i> (48) 3028-5903 - WhatsApp comercial</li>
+                            <li class="mb-3"><i class="bi bi-envelope me-3 fs-5"></i> contato@soprata.com.br</li>
+                            <li class="mb-3"><i class="bi bi-clock me-3 fs-5"></i> Atendimento: Seg a Sex, 9h às 18h</li>
+                            <li class="mb-3"><i class="bi bi-geo-alt me-3 fs-5"></i> Matriz: Florianópolis, SC - Brasil</li>
+                        </ul>
+                        <div class="mt-4">
+                            <span class="badge bg-dark p-3 w-100"><i class="bi bi-cnpj"></i> CNPJ: 00.608.603/0001-70</span>
+                            <p class="mt-3 small text-muted">Natureza Jurídica: Sociedade Empresária Limitada | Porte: Pequeno Porte</p>
+                        </div>
+                        <div class="social-icons mt-4">
+                            <a href="#"><i class="bi bi-instagram fs-4 me-3"></i></a>
+                            <a href="#"><i class="bi bi-facebook fs-4 me-3"></i></a>
+                            <a href="#"><i class="bi bi-linkedin fs-4"></i></a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-7">
+                    <div class="bg-white border rounded-4 p-4 shadow-sm">
+                        <h5 class="fw-semibold mb-3"><i class="bi bi-envelope-paper-fill me-1"></i> Envie sua mensagem</h5>
+                        <form>
+                            <div class="row g-3">
+                                <div class="col-md-6">
+                                    <label class="form-label">Nome completo</label>
+                                    <input type="text" class="form-control" placeholder="Seu nome">
+                                </div>
+                                <div class="col-md-6">
+                                    <label class="form-label">E-mail</label>
+                                    <input type="email" class="form-control" placeholder="seu@email.com">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Telefone</label>
+                                    <input type="text" class="form-control" placeholder="(48) 9xxxx-xxxx">
+                                </div>
+                                <div class="col-12">
+                                    <label class="form-label">Mensagem</label>
+                                    <textarea rows="4" class="form-control" placeholder="Gostaria de saber sobre coleções, orçamentos ou parcerias..."></textarea>
+                                </div>
+                                <div class="col-12">
+                                    <button type="button" class="btn btn-gold px-5 rounded-pill">Enviar <i class="bi bi-send"></i></button>
+                                </div>
+                            </div>
+                        </form>
+                        <div class="mt-4 alert alert-secondary" role="alert">
+                            <i class="bi bi-lightbulb"></i> Dica: Ligue também para (48) 3028-5903 para atendimento rápido sobre pedidos.
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Dados institucionais completos: rodapé com todas informações -->
+    <footer class="footer pt-5 pb-4">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white mb-3">Só Prata Comercial LTDA</h5>
+                    <p><i class="bi bi-building me-2"></i> Razão Social: So Prata Comercial LTDA</p>
+                    <p><i class="bi bi-bank2 me-2"></i> CNPJ: 00.608.603/0001-70</p>
+                    <p><i class="bi bi-calendar-range me-2"></i> Abertura: 18/05/1995</p>
+                    <p><i class="bi bi-pie-chart me-2"></i> Porte: Empresa de Pequeno Porte</p>
+                    <p><i class="bi bi-briefcase-fill me-2"></i> Natureza Jurídica: Sociedade Empresária Limitada</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white mb-3">Informações Legais</h5>
+                    <p>✔️ Situação cadastral: ATIVA<br>✔️ Tempo de mercado: 30 anos, 11 meses e 19 dias<br>✔️ Inscrição Estadual: Isento (comércio) <br>✔️ Matriz registrada em Santa Catarina</p>
+                    <p><i class="bi bi-shield-check"></i> Compromisso com a transparência e ética empresarial.</p>
+                </div>
+                <div class="col-md-4 mb-4">
+                    <h5 class="text-white mb-3">Atendimento e Horários</h5>
+                    <p><i class="bi bi-telephone-fill me-2"></i> <strong>(48) 3028-5903</strong><br> <i class="bi bi-whatsapp"></i> WhatsApp empresarial</p>
+                    <p><i class="bi bi-envelope-at"></i> relacionamento@soprata.com</p>
+                    <div class="mt-3">
+                        <span class="badge bg-gold text-dark p-2">30 anos de tradição e qualidade</span>
+                    </div>
+                </div>
+            </div>
+            <hr class="bg-secondary">
+            <div class="text-center pt-2 small">
+                © 2025 Só Prata Comercial LTDA – Todos os direitos reservados. Feito com <i class="bi bi-suit-heart-fill text-danger"></i> e prata de lei.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- pequeno script para ano dinâmico (opcional) -->
+    <script>
+        // apenas para demonstrar interatividade simples no console ou ano atual
+        console.log("Site Só Prata - Tradição e Brilho desde 1995");
+    </script>
+</body>
+</html>
